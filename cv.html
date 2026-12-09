@@ -73,6 +73,30 @@
   .skills p{font-size:.95rem;color:var(--ink-soft);}
   .skills .lang{margin-bottom:.8rem;font-weight:500;color:var(--ink);}
 
+  @page{size:A4;margin:13mm 15mm;}
+  @media print{
+    html,body{background:#fff;font-size:10pt;line-height:1.35;}
+    main{max-width:none;padding:0;}
+    .masthead,.dl,footer,.cv-head .photo,.cv-head .kicker{display:none;}
+    .cv-head{display:block;padding:0 0 10pt;border-bottom:1px solid var(--ink);}
+    .cv-head h1{font-size:27pt;margin:0 0 3pt;}
+    .cv-head .role{font-size:12pt;margin:0 0 5pt;}
+    .cv-head .contact{font-size:8pt;gap:3pt 8pt;}
+    section{padding:10pt 0;}
+    .sec-head{margin-bottom:5pt;font-size:8pt;}
+    .profile p{font-size:10pt;line-height:1.35;max-width:none;margin-bottom:4pt;}
+    .profile p:last-child{margin-bottom:0;}
+    .role-item{grid-template-columns:78pt 1fr;gap:8pt;padding:6pt 0;break-inside:avoid;}
+    .role-item .when,.role-item .org{font-size:8pt;}
+    .role-item h3,.edu h3{font-size:10pt;}
+    .role-item ul{margin-top:3pt;}
+    .role-item li{font-size:9pt;max-width:none;padding-top:1pt;padding-bottom:1pt;}
+    .two-col{gap:10pt;grid-template-columns:1fr 1fr;break-inside:avoid;}
+    .edu,.skills{font-size:9pt;}
+    .skills .lang{margin-bottom:4pt;}
+    .sec-head{break-after:avoid;}
+  }
+
   footer{border-top:1px solid var(--ink);padding:1.5rem 0 3rem;font-family:'IBM Plex Mono',monospace;font-size:.68rem;color:var(--ink-soft);letter-spacing:.08em;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;}
 </style>
 </head>
@@ -121,10 +145,10 @@
           <li>Work across entrepreneurship, innovation, sustainability and societal development, with a current focus on Prince Daniel's Fellowship and IVA's Entrepreneurship Academy.</li>
           <li>Since 2018, a leading role in Prince Daniel's Fellowship — innovation visits, Prince Daniel's Entrepreneurship Day, entrepreneurship dialogues, and IVA's Entrepreneurship Summit (Production &amp; Technical Director, 2024–2026).</li>
           <li>Department Secretary for IVA Väst — key contact point for IVA Fellows and members of the regional Business Council in western Sweden.</li>
-          <li>Project lead for IVA's Annual Ceremony (Högtidssammankomst) in 2022, 2023, 2025 and 2026.</li>
+          <li>Project lead for IVA's Annual Ceremony (Högtidssammankomst) in 2018, 2022, 2023, 2025 and 2026. In 2026 I coordinated the handover from external ticketing to the entrance and guest support teams at Stockholm City Hall.</li>
           <li>Coordinated &amp; produced IVA's Business Council (2018–2020) and IVA's presence at Almedalen Week (Team Almedalen, 2014–2016).</li>
           <li>Project work in Innovation in the Forestry Industry, The Future of Cities, Resource Efficiency and Circular Economy.</li>
-          <li>Over 130 events produced or led across twelve years — seminars, summits, ceremonies, study visits and webinars.</li>
+          <li>More than 100 events led or produced, including seminars, summits, ceremonies and study visits.</li>
         </ul>
       </div>
     </div>
